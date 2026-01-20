@@ -1,0 +1,25 @@
+占位符图标: team.png
+颜色: #A7A7A7
+状态: inactive
+
+SVG内容:
+
+    <svg width="81" height="81" viewBox="0 0 81 81" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="40.5" cy="25" r="8" fill="#A7A7A7"/>
+      <path d="M40.5 38C32 38 25 42 25 47V55H56V47C56 42 49 38 40.5 38Z" fill="#A7A7A7"/>
+      <circle cx="25" cy="30" r="6" fill="#A7A7A7" opacity="0.7"/>
+      <circle cx="56" cy="30" r="6" fill="#A7A7A7" opacity="0.7"/>
+      <path d="M15 50C15 47 19 44 25 44V52H15V50Z" fill="#A7A7A7" opacity="0.7"/>
+      <path d="M66 50C66 47 62 44 56 44V52H66V50Z" fill="#A7A7A7" opacity="0.7"/>
+    </svg>
+  
+
+请使用以下方法之一替换此占位符：
+1. 使用在线SVG转PNG工具转换上面的SVG
+2. 从图标库下载合适的图标
+3. 使用设计工具创建专业图标
+
+推荐工具：
+- https://www.iconfont.cn/ (阿里图标库)
+- https://www.flaticon.com/ (Flaticon)
+- https://iconify.design/ (Iconify)
